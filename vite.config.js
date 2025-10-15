@@ -10,5 +10,9 @@ export default defineConfig({
       input: './index.html',
     },
   },
+  "engines": {
+  "node": "20.x"
+}
+
 })
 
